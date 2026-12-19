@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm a software engineer at The Economist.
+I'm a software engineer.
 
 I've previously spent time on healthcare, intranet, smart speakers, data publishing systems, MPEG video multiplexing, apps for broadcast TV and financial data streaming libraries. I've dabbled in the odd website over the years as well.
 
